@@ -10,3 +10,5 @@ Le **Cap Hebdo** t'aide à choisir les actions sur lesquelles tu souhaites avanc
 Les actions que tu ne souhaites pas planifier tout de suite peuvent rester dans ta **réserve**. Une action liée à un préalable ne pourra être terminée qu'après celui-ci ; tu peux planifier les deux dans la même semaine en respectant leur ordre.
 
 En fin de semaine, le bilan permet de regarder le chemin parcouru et de décider quoi faire des actions restantes.
+
+<img width="1280" height="840" alt="Une micro-action planifiée dans la semaine" src="https://github.com/user-attachments/assets/59b65d3d-ef05-4ba1-b826-4b6012fb4c52" />
