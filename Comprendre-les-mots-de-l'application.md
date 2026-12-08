@@ -5,6 +5,7 @@
 | Vision | La direction dans laquelle tu veux avancer. | Me sentir plus en forme au quotidien. |
 | Identité | La personne que tu veux devenir ou la façon dont tu veux agir. | Je prends soin de mon énergie. |
 | Pilier | Un domaine sur lequel agir pour faire vivre une identité. | Bouger régulièrement. |
+| Objectif | Le résultat que tu veux obtenir dans un pilier. | Marcher deux fois par semaine. |
 | Étape | Un résultat intermédiaire à atteindre dans un pilier. | Préparer une première marche. |
 | Micro-action | Une action précise que tu peux réaliser et terminer. | Marcher 10 minutes après le déjeuner. |
 | Cap Hebdo | Ton espace pour choisir et organiser les actions de la semaine. | Prévoir cette marche mercredi midi. |
