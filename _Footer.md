@@ -1,0 +1,1 @@
+[Ouvrir l'application](https://jlegac.github.io/onestepafteranother/) · [Accueil de la notice](https://github.com/JLEGAC/onestepafteranother/wiki) · [Signaler un problème](https://github.com/JLEGAC/onestepafteranother/issues/new?template=bug.yml)
