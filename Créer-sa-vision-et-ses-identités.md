@@ -1,15 +1,18 @@
 # Créer sa vision et ses identités
 
-## Ta vision
+Dans **Vision**, retrouve ta phrase, tes valeurs et les cartes de tes identités. Le crayon à côté de **Ma vision** permet aussi de noter tes qualités. Sélectionne **Mes valeurs** pour modifier tes mots repères.
 
-Ta vision décrit la direction dans laquelle tu souhaites avancer. Une phrase courte suffit pour commencer. Dans **Vision**, tu peux ensuite compléter ton récit, noter ce qui compte pour toi et ajouter des mots ou des images qui te parlent.
+<img width="1280" height="840" alt="Vue Vision avec trois identités" src="https://github.com/user-attachments/assets/a7bc544c-5416-4b75-bb31-fde133365d67" />
 
-## Tes identités
+Dans **Identités**, chaque colonne réunit les habitudes et les piliers d’une identité. Sur téléphone, fais glisser le tableau vers la droite. **Ouvrir un espace administratif** ajoute une colonne pour tes démarches si tu en as besoin.
 
-Une identité représente une facette de la personne que tu veux devenir ou une manière d'agir que tu veux cultiver. Donne-lui un nom et, si tu le souhaites, décris ce qu'elle signifie pour toi.
+1. Choisis **Ajouter une identité**, donne-lui un nom et un symbole, puis enregistre-la.
+2. Choisis **Ajouter un pilier**, par exemple « Écriture ». Dans ce pilier, clique sur **Ajouter un objectif** et saisis « Écrire une première scène ».
+3. Ouvre l’objectif pour **Ajouter une étape**, par exemple « Trouver le début de mon histoire ». Ouvre l’étape et sélectionne **Ajouter une action** : « Noter trois idées ».
+4. Si tu veux faire cette action cette semaine, choisis **Prévoir cette semaine**. Sinon, laisse-la dans ta réserve.
 
-Tu peux organiser une identité en **piliers**, puis en **étapes** et en **micro-actions**. Les actions peuvent aussi être liées directement à une identité.
+Les titres des objectifs restent visibles quand leurs étapes sont repliées. Dès qu’une identité a deux piliers, **Filtrer par pilier** te permet de te concentrer sur l’un d’eux. Les autres colonnes restent visibles.
 
-**Exemple :** « Je prends soin de mon énergie » → « Bouger régulièrement » → « Préparer une marche » → « Marcher 10 minutes après le déjeuner ».
+Tes anciennes étapes sont dans **Étapes à classer**. Pour en rattacher une, crée un objectif dans le même pilier, ouvre **Modifier l’étape**, choisis l’**Objectif** puis enregistre. Ses actions restent liées.
 
-Tu peux modifier ces éléments au fil du temps. [[Voir le lexique|Comprendre les mots de l'application]].
+<img width="1280" height="840" alt="Identités côte à côte : un objectif est ouvert sur son étape et son action" src="https://github.com/user-attachments/assets/095504f3-d45a-4db9-8e6c-af0b4a7fc970" />
