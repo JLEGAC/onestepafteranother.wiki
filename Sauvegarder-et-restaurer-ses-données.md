@@ -2,12 +2,15 @@
 
 ## Sauvegarde locale
 
-Dans **Profil**, utilise **Exporter ma sauvegarde** pour télécharger un fichier JSON. Conserve-le dans un endroit sûr : les données locales peuvent disparaître si les données du navigateur sont effacées ou si l'appareil est perdu.
+1. Ouvre **Profil**, puis la section **Mes données**.
+2. Dans **Exporter ma sauvegarde**, clique sur **Exporter** : un fichier JSON est téléchargé. Conserve-le dans un endroit sûr : les données locales peuvent disparaître si les données du navigateur sont effacées ou si l'appareil est perdu.
 
-L'option **Importer une sauvegarde** permet de vérifier son contenu avant de choisir une fusion ou un remplacement. Lis l'aperçu et les confirmations avant de valider : un remplacement modifie les données présentes sur l'appareil.
+Pour restaurer, ouvre **Profil**, clique sur **Importer** sous **Importer une sauvegarde**, puis sélectionne le fichier JSON. L'aperçu te propose **Fusionner** ou **Remplacer et importer**. Lis l'aperçu et les confirmations avant de valider : un remplacement modifie les données présentes sur l'appareil.
 
-## Sauvegarde cloud
+## Sauvegarde Dropbox
 
-Tu peux utiliser [[Dropbox|Utiliser Dropbox]] ou [[Supabase|Utiliser Supabase]]. Un seul service cloud est actif à la fois. Pour Dropbox, l'historique propose des versions et crée des copies de sécurité avant restauration.
+Pour conserver une copie ailleurs que sur ton appareil, suis [Utiliser Dropbox](https://github.com/JLEGAC/onestepafteranother/wiki/Utiliser-Dropbox).
 
 Une sauvegarde exportée reste sous ton contrôle. Vérifie régulièrement que tu peux retrouver tes fichiers et que tes sauvegardes sont récentes.
+
+<img width="728" height="293" alt="Boutons Exporter et Importer dans le profil" src="https://github.com/user-attachments/assets/fa72d062-425e-47be-9b32-3fd618c8accd" />
